@@ -28,3 +28,6 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## Site structure
+- Keep the VS Enterprise brochure content on `/` until distinct shareable pages are requested; set its page-specific metadata on the index route.
