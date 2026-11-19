@@ -151,6 +151,14 @@
   --sidebar-accent-foreground: oklch(0.96 0.012 224);
   --sidebar-border: oklch(1 0 0 / 10%);
   --sidebar-ring: oklch(0.68 0.08 220);
+
+  --brand-deep: oklch(0.16 0.045 249);
+  --brand-mid: oklch(0.38 0.075 244);
+  --brand-teal: oklch(0.74 0.09 203);
+  --brand-mist: oklch(0.91 0.025 210);
+  --brand-light: oklch(0.23 0.04 249);
+  --brand-line: oklch(0.42 0.035 235);
+  --brand-quiet: oklch(0.78 0.018 238);
 }
 
 @layer base {
@@ -198,7 +206,7 @@
   .nav-cta svg { width: 1rem; height: 1rem; }
   .mobile-menu-toggle { display: none; }
 
-  .hero-section { color: var(--primary-foreground); background: var(--brand-deep); overflow: hidden; }
+  .hero-section { color: var(--brand-mist); background: var(--brand-deep); overflow: hidden; }
   .hero-inner { position: relative; min-height: 41rem; display: grid; grid-template-columns: 0.94fr 1.06fr; align-items: center; gap: 2rem; padding-block: 5.5rem; }
   .hero-copy { position: relative; z-index: 1; max-width: 37rem; padding-block: 2rem; }
   .eyebrow { display: flex; align-items: center; gap: 0.7rem; margin: 0 0 1.3rem; color: var(--muted-foreground); font-size: 0.76rem; font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase; }
@@ -206,16 +214,16 @@
   .hero-eyebrow { color: var(--brand-mist); }
   .hero-copy h1 { max-width: 12ch; margin: 0; font-size: clamp(3rem, 4.6vw, 4.8rem); line-height: 1.13; }
   .hero-description { max-width: 31rem; margin: 1.7rem 0 0; color: var(--brand-mist); font-size: 1.08rem; line-height: 1.75; }
-  .hero-link { display: inline-flex; align-items: center; gap: 0.65rem; margin-top: 2rem; color: var(--primary-foreground); font-size: 0.95rem; font-weight: 600; text-decoration: none; border-bottom: 1px solid var(--brand-teal); padding-bottom: 0.6rem; }
+  .hero-link { display: inline-flex; align-items: center; gap: 0.65rem; margin-top: 2rem; color: var(--brand-mist); font-size: 0.95rem; font-weight: 600; text-decoration: none; border-bottom: 1px solid var(--brand-teal); padding-bottom: 0.6rem; }
   .hero-link svg { width: 1rem; transition: transform 160ms ease; }
   .hero-link:hover svg { transform: translate(2px, 2px); }
   .hero-proof { display: flex; align-items: center; gap: 0.85rem; margin-top: 4rem; color: var(--brand-mist); font-size: 0.85rem; }
   .proof-rule { width: 2.25rem; height: 1px; background: var(--brand-teal); }
-  .hero-proof strong { margin-right: 0.35rem; color: var(--primary-foreground); font-family: var(--font-display); font-size: 1.5rem; font-weight: 400; }
+  .hero-proof strong { margin-right: 0.35rem; color: var(--brand-mist); font-family: var(--font-display); font-size: 1.5rem; font-weight: 400; }
   .hero-image-wrap { position: relative; min-width: 0; height: 30rem; }
   .hero-image { width: 100%; height: 100%; object-fit: cover; object-position: 64% center; }
-  .image-caption { position: absolute; right: 0; bottom: 0; left: 0; display: flex; justify-content: space-between; gap: 1rem; padding: 0.9rem 1rem; color: var(--primary-foreground); background: var(--brand-mid); font-size: 0.76rem; }
-  .hero-scroll { position: absolute; right: 0; bottom: 1.6rem; display: grid; width: 2.8rem; aspect-ratio: 1; place-items: center; color: var(--primary-foreground); border: 1px solid color-mix(in oklab, var(--primary-foreground) 35%, transparent); }
+  .image-caption { position: absolute; right: 0; bottom: 0; left: 0; display: flex; justify-content: space-between; gap: 1rem; padding: 0.9rem 1rem; color: var(--brand-mist); background: var(--brand-mid); font-size: 0.76rem; }
+  .hero-scroll { position: absolute; right: 0; bottom: 1.6rem; display: grid; width: 2.8rem; aspect-ratio: 1; place-items: center; color: var(--brand-mist); border: 1px solid color-mix(in oklab, var(--brand-mist) 35%, transparent); }
   .hero-scroll svg { width: 1.2rem; }
 
   .overview-band { border-bottom: 1px solid var(--border); background: var(--brand-light); }
@@ -233,15 +241,15 @@
   .product-number { color: var(--brand-teal); font-size: 0.78rem; font-weight: 600; }
   .product-row h3 { margin: 0; color: var(--foreground); font-size: 1.45rem; }
   .product-row p { margin: 0; color: var(--muted-foreground); font-size: 0.9rem; }
-  .product-arrow { width: 1.2rem; color: var(--brand-mid); }
+  .product-arrow { width: 1.2rem; color: var(--brand-teal); }
 
-  .about-section { position: relative; overflow: hidden; color: var(--primary-foreground); background: var(--brand-deep); }
+  .about-section { position: relative; overflow: hidden; color: var(--brand-mist); background: var(--brand-deep); }
   .about-inner { position: relative; display: grid; grid-template-columns: 0.75fr 1.25fr; gap: 4rem; align-items: start; min-height: 28rem; padding-block: 6rem; }
   .about-index { margin: 0.6rem 0 0; color: var(--brand-mist); font-size: 0.75rem; font-weight: 600; letter-spacing: 0.06em; }
   .about-content { max-width: 44rem; }
-  .about-content h2 { color: var(--primary-foreground); }
+  .about-content h2 { color: var(--brand-mist); }
   .about-content > p { max-width: 38rem; margin: 1.35rem 0 0; color: var(--brand-mist); font-size: 1.02rem; line-height: 1.85; }
-  .about-note { display: flex; align-items: center; gap: 0.8rem; margin-top: 2rem; color: var(--primary-foreground); font-size: 0.84rem; }
+  .about-note { display: flex; align-items: center; gap: 0.8rem; margin-top: 2rem; color: var(--brand-mist); font-size: 0.84rem; }
   .about-note-line { width: 2rem; height: 1px; background: var(--brand-teal); }
   .about-stamp { position: absolute; right: 0; bottom: 2rem; display: flex; align-items: center; gap: 0.7rem; color: var(--brand-teal); }
   .about-stamp > span:first-child { font-family: var(--font-display); font-size: 2.3rem; }
