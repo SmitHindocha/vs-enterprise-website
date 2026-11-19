@@ -1,6 +1,6 @@
 import { useState } from "react";
 import { createFileRoute } from "@tanstack/react-router";
-import { ArrowDownRight, ArrowRight, ArrowUpRight, Menu, X } from "lucide-react";
+import { ArrowDownRight, ArrowRight, ArrowUpRight, Mail, Menu, Phone, X } from "lucide-react";
 
 import fastenersImage from "@/assets/fasteners-showcase.jpg";
 import { Button } from "@/components/ui/button";
@@ -65,6 +65,7 @@ function Index() {
             <a href="#products" onClick={closeMenu}>Products</a>
             <a href="#about" onClick={closeMenu}>About us</a>
             <a href="#location" onClick={closeMenu}>Our reach</a>
+            <a href="#contact" onClick={closeMenu}>Contact</a>
             <Button asChild className="nav-cta" size="sm">
               <a href="#products" onClick={closeMenu}>Explore our range <ArrowUpRight aria-hidden="true" /></a>
             </Button>
@@ -157,6 +158,33 @@ function Index() {
             <p>Based in Jamnagar, Gujarat, VS Enterprise supplies businesses across India.</p>
           </div>
           <a className="reach-link" href="#products">View our product range <ArrowRight aria-hidden="true" /></a>
+        </div>
+      </section>
+
+      <section aria-labelledby="contact-title" className="contact-section section-space" id="contact">
+        <div className="contact-inner page-width">
+          <div className="contact-heading">
+            <p className="eyebrow"><span /> Contact VS Enterprise</p>
+            <h2 id="contact-title">Let’s talk about<br />your requirements.</h2>
+            <p>Reach us directly for product and business enquiries.</p>
+          </div>
+          <div className="contact-details">
+            <a className="contact-row" href="mailto:vsenterprise592@gmail.com">
+              <span className="contact-icon"><Mail aria-hidden="true" /></span>
+              <span className="contact-copy"><span>Email</span><strong>vsenterprise592@gmail.com</strong></span>
+              <ArrowUpRight aria-hidden="true" className="contact-arrow" />
+            </a>
+            <a className="contact-row" href="tel:+919429271236">
+              <span className="contact-icon"><Phone aria-hidden="true" /></span>
+              <span className="contact-copy"><span>Hitendra Hindocha</span><strong>+91 94292 71236</strong></span>
+              <ArrowUpRight aria-hidden="true" className="contact-arrow" />
+            </a>
+            <a className="contact-row" href="tel:+919558782550">
+              <span className="contact-icon"><Phone aria-hidden="true" /></span>
+              <span className="contact-copy"><span>Smit Hindocha</span><strong>+91 95587 82550</strong></span>
+              <ArrowUpRight aria-hidden="true" className="contact-arrow" />
+            </a>
+          </div>
         </div>
       </section>
 
