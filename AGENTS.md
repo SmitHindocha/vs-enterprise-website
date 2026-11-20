@@ -30,4 +30,4 @@ use the editor.
 <!-- LOVABLE:END -->
 
 ## Site structure
-- Keep the VS Enterprise brochure content on `/` until distinct shareable pages are requested; set its page-specific metadata on the index route.
+- Organize VS Enterprise brochure content across separate shareable Home (`/`), Products (`/products`), About (`/about`), and Contact (`/contact`) pages, each with page-specific metadata.
