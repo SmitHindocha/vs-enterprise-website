@@ -2,7 +2,7 @@ export const products = [
   { number: "01", name: "Nuts" },
   { number: "02", name: "Washers" },
   { number: "03", name: "Valve Pins" },
-  { number: "04", name: "Dust Caps" },
+  { number: "04", name: "Dust Caps (Tyre tube)" },
   { number: "05", name: "Bolts" },
   { number: "06", name: "Screws" },
   { number: "07", name: "Electrical Pins" },
