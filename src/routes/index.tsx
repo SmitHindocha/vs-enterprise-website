@@ -50,7 +50,7 @@ function HomePage() {
             </div>
             <div className="hero-image-wrap">
               <img
-                alt="Workshop assortment of zinc-plated nuts, washers, bolts and screws, brass pins, and black tyre-tube dust caps"
+                alt="Catalogue arrangement of zinc-plated nuts, washers, bolts and screws, brass pins, and black tyre-tube dust caps"
                 className="hero-image"
                 height={1024}
                 src={fastenersImage}
