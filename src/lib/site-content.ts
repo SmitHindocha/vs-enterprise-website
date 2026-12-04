@@ -9,6 +9,12 @@ export const products = [
   { number: "08", name: "Customized Metal Products" },
 ];
 
+export const businessHours = {
+  days: { start: "Saturday", end: "Thursday" },
+  opensAt: { hour: 9, minute: 0 },
+  closesAt: { hour: 19, minute: 30 },
+} as const;
+
 export const companyIntroduction = [
   "VS Enterprise, based in Jamnagar, Gujarat, is a trusted manufacturer and supplier of high-quality MS (Mild Steel) and Brass components, catering to diverse industrial and commercial requirements across India.",
   "With expertise in manufacturing precision-engineered components such as Nuts, Washers, Valve Pins, Dust Caps, Bolts, Screws, Electrical Pins and a wide range of customized metal products, we are committed to delivering exceptional quality, consistency and reliability.",

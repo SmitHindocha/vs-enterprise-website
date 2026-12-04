@@ -1,7 +1,14 @@
 import { createFileRoute } from "@tanstack/react-router";
-import { ArrowUpRight, Mail, MapPin, Phone } from "lucide-react";
+import { ArrowUpRight, Clock3, Mail, MapPin, Phone } from "lucide-react";
 
 import { SiteLayout } from "@/components/site-layout";
+import { businessHours } from "@/lib/site-content";
+
+function formatBusinessTime({ hour, minute }: { hour: number; minute: number }) {
+  const period = hour < 12 ? "AM" : "PM";
+  const displayHour = hour % 12 || 12;
+  return `${displayHour}:${String(minute).padStart(2, "0")} ${period}`;
+}
 
 export const Route = createFileRoute("/contact")({
   head: () => ({
@@ -60,6 +67,14 @@ function ContactPage() {
               <span className="contact-copy"><span>Smit Hindocha</span><strong>+91 95587 82550</strong></span>
               <ArrowUpRight aria-hidden="true" className="contact-arrow" />
             </a>
+            <div className="contact-row hours-row">
+              <span className="contact-icon"><Clock3 aria-hidden="true" /></span>
+              <span className="contact-copy">
+                <span>Working hours</span>
+                <strong>{businessHours.days.start} – {businessHours.days.end}</strong>
+                <span>{formatBusinessTime(businessHours.opensAt)} – {formatBusinessTime(businessHours.closesAt)}</span>
+              </span>
+            </div>
           </div>
         </section>
       </main>

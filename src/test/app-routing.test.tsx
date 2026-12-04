@@ -3,6 +3,7 @@ import { createRouter, rootRouteId } from "@tanstack/react-router";
 import { describe, expect, it } from "vitest";
 
 import { routeTree } from "@/routeTree.gen";
+import { businessHours } from "@/lib/site-content";
 
 // Match routes without running loaders or rendering: loaders may need a server or
 // network the test run lacks, and jsdom never loads the stylesheets React waits on.
@@ -22,5 +23,13 @@ describe("App routing", () => {
 
     expect(matches.at(-1)?.routeId).not.toBe(rootRouteId);
     expect(matches.at(-1)?.fullPath).toBe(path);
+  });
+
+  it("keeps the stated business days and hours", () => {
+    expect(businessHours).toEqual({
+      days: { start: "Saturday", end: "Thursday" },
+      opensAt: { hour: 9, minute: 0 },
+      closesAt: { hour: 19, minute: 30 },
+    });
   });
 });
