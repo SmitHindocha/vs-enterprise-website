@@ -287,12 +287,15 @@
   .footer-inner > p { margin: 0; color: var(--muted-foreground); font-size: 0.76rem; }
   .footer-hours { display: grid; gap: 0.2rem; max-width: 17rem; color: var(--muted-foreground); font-size: 0.76rem; line-height: 1.45; }
   .footer-hours-title { color: var(--foreground); font-weight: 600; }
+  .registration-line { margin: 0; color: var(--muted-foreground); font-size: 0.78rem; line-height: 1.6; overflow-wrap: anywhere; }
+  .footer-registration { flex-basis: 100%; }
 
   .home-intro { padding-block: 6rem; }
   .home-intro-heading { display: grid; grid-template-columns: 0.75fr 1.25fr; gap: 4rem; align-items: start; }
   .home-intro-heading h2, .interior-heading h1 { margin: 0; color: var(--foreground); font-size: 3.2rem; line-height: 1.2; }
   .home-intro-copy { max-width: 48rem; }
   .home-intro-copy p { margin: 0 0 1.2rem; color: var(--muted-foreground); line-height: 1.85; }
+  .home-intro-copy .registration-line { margin: 1.5rem 0; padding-left: 1rem; border-left: 2px solid var(--brand-teal); }
   .home-intro-copy p:last-child { margin-top: 2rem; color: var(--primary); font-family: var(--font-display); font-size: 1.15rem; }
   .interior-heading { padding-block: 5.5rem 4rem; border-bottom: 1px solid var(--border); }
   .interior-heading-grid { display: grid; grid-template-columns: minmax(0, 1fr) minmax(17rem, 0.75fr); gap: 3rem; align-items: end; }

@@ -4,7 +4,7 @@ import { ArrowRight, ArrowUpRight } from "lucide-react";
 import { SiteLayout } from "@/components/site-layout";
 import fastenersImage from "@/assets/fasteners-showcase.jpg";
 import { Button } from "@/components/ui/button";
-import { companyIntroduction } from "@/lib/site-content";
+import { companyIntroduction, companyRegistration } from "@/lib/site-content";
 
 export const Route = createFileRoute("/")({
   head: () => ({
@@ -80,6 +80,7 @@ function HomePage() {
             <div className="home-intro-copy">
               {companyIntroduction.map((paragraph) => <p key={paragraph}>{paragraph}</p>)}
               <p>VS Enterprise – Your Reliable Partner for Quality Metal Components.</p>
+              <p className="registration-line">{companyRegistration}</p>
               <Button asChild className="nav-cta" size="sm">
                 <Link to="/about">More about us <ArrowUpRight aria-hidden="true" /></Link>
               </Button>

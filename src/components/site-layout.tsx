@@ -3,7 +3,7 @@ import { Link } from "@tanstack/react-router";
 import { ArrowUpRight, Menu, X } from "lucide-react";
 
 import { Button } from "@/components/ui/button";
-import { businessHours, formatBusinessTime } from "@/lib/site-content";
+import { businessHours, companyRegistration, formatBusinessTime } from "@/lib/site-content";
 
 const navigation = [
   { label: "Home", to: "/" as const },
@@ -67,6 +67,7 @@ export function SiteLayout({ children }: { children: ReactNode }) {
             <span>{businessHours.closedDay}: Closed</span>
           </div>
           <Link className="back-to-top" to="/">Back to home <ArrowUpRight aria-hidden="true" /></Link>
+          <p className="registration-line footer-registration">{companyRegistration}</p>
         </div>
       </footer>
     </>

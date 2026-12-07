@@ -3,7 +3,7 @@ import { createRouter, rootRouteId } from "@tanstack/react-router";
 import { describe, expect, it } from "vitest";
 
 import { routeTree } from "@/routeTree.gen";
-import { businessHours } from "@/lib/site-content";
+import { businessHours, companyRegistration } from "@/lib/site-content";
 
 // Match routes without running loaders or rendering: loaders may need a server or
 // network the test run lacks, and jsdom never loads the stylesheets React waits on.
@@ -32,5 +32,11 @@ describe("App routing", () => {
       closesAt: { hour: 19, minute: 30 },
       closedDay: "Friday",
     });
+  });
+
+  it("keeps the stated GST and MSME registration details", () => {
+    expect(companyRegistration).toBe(
+      "Registered MSME & GST Compliant Enterprise | GSTIN: 24ABZPH4510Q1Z3 | URN: UDYAM-GJ-10-0031832",
+    );
   });
 });

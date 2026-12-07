@@ -16,6 +16,9 @@ export const businessHours = {
   closedDay: "Friday",
 } as const;
 
+export const companyRegistration =
+  "Registered MSME & GST Compliant Enterprise | GSTIN: 24ABZPH4510Q1Z3 | URN: UDYAM-GJ-10-0031832";
+
 export function formatBusinessTime({ hour, minute }: { hour: number; minute: number }) {
   const period = hour < 12 ? "AM" : "PM";
   const displayHour = hour % 12 || 12;
