@@ -285,6 +285,8 @@
   .footer-brand .brand-mark { width: 2.2rem; font-size: 0.85rem; }
   .footer-brand .brand-name { font-size: 0.95rem; }
   .footer-inner > p { margin: 0; color: var(--muted-foreground); font-size: 0.76rem; }
+  .footer-hours { display: grid; gap: 0.2rem; max-width: 17rem; color: var(--muted-foreground); font-size: 0.76rem; line-height: 1.45; }
+  .footer-hours-title { color: var(--foreground); font-weight: 600; }
 
   .home-intro { padding-block: 6rem; }
   .home-intro-heading { display: grid; grid-template-columns: 0.75fr 1.25fr; gap: 4rem; align-items: start; }

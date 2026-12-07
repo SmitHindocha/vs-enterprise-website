@@ -13,7 +13,14 @@ export const businessHours = {
   days: { start: "Saturday", end: "Thursday" },
   opensAt: { hour: 9, minute: 0 },
   closesAt: { hour: 19, minute: 30 },
+  closedDay: "Friday",
 } as const;
+
+export function formatBusinessTime({ hour, minute }: { hour: number; minute: number }) {
+  const period = hour < 12 ? "AM" : "PM";
+  const displayHour = hour % 12 || 12;
+  return `${displayHour}:${String(minute).padStart(2, "0")} ${period}`;
+}
 
 export const companyIntroduction = [
   "VS Enterprise, based in Jamnagar, Gujarat, is a trusted manufacturer and supplier of high-quality MS (Mild Steel) and Brass components, catering to diverse industrial and commercial requirements across India.",

@@ -30,6 +30,7 @@ describe("App routing", () => {
       days: { start: "Saturday", end: "Thursday" },
       opensAt: { hour: 9, minute: 0 },
       closesAt: { hour: 19, minute: 30 },
+      closedDay: "Friday",
     });
   });
 });
