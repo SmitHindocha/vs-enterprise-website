@@ -281,14 +281,25 @@
   .contact-arrow { width: 1.1rem; color: var(--brand-teal); transition: transform 160ms ease; }
   .contact-row:hover .contact-arrow, .contact-row:focus-visible .contact-arrow { transform: translate(2px, -2px); }
   .site-footer { background: var(--background); border-top: 1px solid var(--border); }
-  .footer-inner { min-height: 7.5rem; display: flex; align-items: center; justify-content: space-between; gap: 2rem; }
+  .footer-inner { padding-top: 2.5rem; }
+  .footer-main { display: grid; grid-template-columns: minmax(0, 1.15fr) minmax(15rem, 1fr) minmax(12rem, 0.8fr); gap: 3rem; padding-bottom: 2.25rem; }
+  .footer-company { display: grid; align-content: start; justify-items: start; gap: 0.55rem; }
   .footer-brand .brand-mark { width: 2.2rem; font-size: 0.85rem; }
   .footer-brand .brand-name { font-size: 0.95rem; }
-  .footer-inner > p { margin: 0; color: var(--muted-foreground); font-size: 0.76rem; }
-  .footer-hours { display: grid; gap: 0.2rem; max-width: 17rem; color: var(--muted-foreground); font-size: 0.76rem; line-height: 1.45; }
-  .footer-hours-title { color: var(--foreground); font-weight: 600; }
+  .footer-company > p { margin: 0; color: var(--muted-foreground); font-size: 0.78rem; line-height: 1.5; }
+  .footer-section-title { display: block; margin-bottom: 0.25rem; color: var(--foreground); font-size: 0.8rem; font-weight: 600; }
+  .footer-contact { display: grid; align-content: start; justify-items: start; gap: 0.65rem; min-width: 0; }
+  .footer-contact-link { display: grid; grid-template-columns: 1rem minmax(0, 1fr); align-items: start; gap: 0.65rem; min-width: 0; color: var(--muted-foreground); font-size: 0.78rem; line-height: 1.5; text-decoration: none; overflow-wrap: anywhere; }
+  .footer-contact-link svg { width: 1rem; height: 1rem; margin-top: 0.1rem; color: var(--brand-teal); }
+  .footer-contact-link:hover, .footer-contact-link:focus-visible { color: var(--primary); }
+  .footer-contact-name { display: block; color: var(--muted-foreground); }
+  .footer-contact-link strong { display: block; color: var(--foreground); font-weight: 500; }
+  .footer-hours { display: grid; align-content: start; justify-items: start; gap: 0.3rem; color: var(--muted-foreground); font-size: 0.78rem; line-height: 1.5; }
   .registration-line { margin: 0; color: var(--muted-foreground); font-size: 0.78rem; line-height: 1.6; overflow-wrap: anywhere; }
-  .footer-registration { flex-basis: 100%; }
+  .footer-bottom { display: grid; grid-template-columns: minmax(0, 1fr) auto; align-items: end; gap: 2rem; padding-block: 1.25rem 1.5rem; border-top: 1px solid var(--border); }
+  .footer-registration { min-width: 0; }
+  .footer-registration .footer-section-title { margin-bottom: 0.2rem; }
+  .footer-bottom .back-to-top { align-self: end; }
 
   .home-intro { padding-block: 6rem; }
   .home-intro-heading { display: grid; grid-template-columns: 0.75fr 1.25fr; gap: 4rem; align-items: start; }
@@ -347,8 +358,8 @@
     .home-intro-heading, .about-copy { grid-template-columns: 1fr; gap: 2rem; }
     .interior-heading-grid { grid-template-columns: 1fr; gap: 1.3rem; }
     .contact-page { grid-template-columns: 1fr; gap: 2rem; }
-    .footer-inner { flex-wrap: wrap; justify-content: flex-start; padding-block: 1.6rem; gap: 1rem 2rem; }
-    .footer-inner > p:nth-of-type(2) { flex-basis: calc(100% - 12rem); }
+    .footer-main { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 2rem; }
+    .footer-company { grid-column: 1 / -1; }
   }
 
   @media (max-width: 600px) {
@@ -403,8 +414,11 @@
     .contact-row.hours-row { grid-template-columns: 2.5rem minmax(0, 1fr); }
     .contact-icon { width: 2.35rem; }
     .contact-copy strong { font-size: 0.9rem; }
-    .footer-inner { display: grid; grid-template-columns: 1fr; gap: 0.8rem; padding-block: 1.5rem; }
-    .footer-inner > p:nth-of-type(2) { flex-basis: auto; }
+    .footer-inner { padding-top: 1.75rem; }
+    .footer-main { grid-template-columns: 1fr; gap: 1.5rem; padding-bottom: 1.5rem; }
+    .footer-company { grid-column: auto; }
+    .footer-bottom { grid-template-columns: 1fr; gap: 1rem; }
+    .footer-bottom .back-to-top { justify-self: start; }
   }
 
   @media (prefers-reduced-motion: reduce) {
